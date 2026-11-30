@@ -163,7 +163,7 @@ export const COMPETENCIAS = [
 ];
 
 // ===== Proyectos = Cápsulas Hoi-Poi (los 16 casos de rodrigonegrete.es, mismo orden) =====
-const SITE = "https://www.rodrigonegrete.es";
+const SITE = "https://rodrigonegrete.es";
 export type Project = {
   name: string; tag: string; cat: string; year: string; title: string; desc: string; role: string;
   tech: string[]; img: string; imgAlt?: string; caseUrl?: string; live?: string; liveLabel?: string; cap: string; star?: boolean;
@@ -362,7 +362,7 @@ export const CONTACT = {
   whatsapp: "34653567610",
   linkedin: "https://www.linkedin.com/in/rodrigonegretearos/",
   github: "https://github.com/Ronegret",
-  web: "https://www.rodrigonegrete.es/",
-  cv: "https://www.rodrigonegrete.es/cv/",
+  web: "https://rodrigonegrete.es/",
+  cv: "https://rodrigonegrete.es/cv/",
   waText: "Hola Rodrigo, reuní las 7 esferas del dragón en tu web y quiero hablar contigo...",
 };
