@@ -261,6 +261,7 @@ export const PROJECTS: Project[] = [
       ["UX", "Casi todo el mundo llega desde la bio de Instagram, con el móvil. Un cotizador de cinco preguntas abre WhatsApp con el mensaje ya escrito, y cada obra abre un visor con su ficha y un botón «Quiero uno así»."],
       ["Marca", "Papel #F3EFE6, tinta #121212 y rojo sello #C21F14, con Archivo y Dela Gothic One. La aguja manda: una intro de 5 s dibuja y entinta el logo, y en la portada tres viñetas salen en gris y se llenan de color hasta un «BZZZZ!». Al bajar, cada capítulo entra con su onomatopeya."],
       ["Concurso", "Tres agentes de IA hicieron un prototipo cada uno (Viñeta, Póster y Tinta). Un cuarto agente, el jurado, los puntuó en ocho criterios. Ganó Viñeta con 61 sobre 80 y se le injertaron cuatro ideas de los otros dos."],
+      ["Trayectoria", "En Google no había nada sobre él: su historia salió de sus 178 publicaciones de Instagram. 8 primeros lugares y 11 podios en convenciones de Chile, mejor del evento en la Silla del Sol 2025 y 4 veces jurado, cada dato comprobado en sus posts o en la foto del trofeo."],
       ["Instagram", "Behold y una GitHub Action descargan las últimas fotos una vez al día y publican solo si hay nuevas, con una lista de fotos que no deben salir. Si algo falla, se quedan las últimas buenas."],
       ["Resultados", "De 9,4 MB a 956 KB en el móvil, 644 KB al abrir, 0 fallos en axe-core y nada fuera del ancho a 390 px. Falta conectar Instagram y probar en un iPhone real."],
     ],
