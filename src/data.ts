@@ -195,6 +195,16 @@ export const PROJECTS: Project[] = [
     desc: "Producto digital completo para horóscopo, tarot, carta natal, numerología y comunidad: IA personalizada, 17 tipos de lectura, 4 tonos de respuesta, planes premium y una marca visual memorable.",
     role: "Producto, UX writing, marca y PWA", tech: ["AI product", "PWA", "UX writing", "Freemium"],
     caseUrl: `${SITE}/zodi/`, live: "https://zodi.aibueno.es", liveLabel: "zodi.aibueno.es" },
+  { name: "AIbueno Studio", tag: "Proyecto propio", cat: "Producto", year: "2026", cap: "#00dbb6", img: "aibueno-v2",
+    title: "Una agencia de IA con el precio a la vista",
+    desc: "Proyecto propio de Barcelona para practicar cómo se cuentan y se venden webs, apps y agentes de IA. Siete capítulos, precios publicados y mediciones reales de peso y accesibilidad.",
+    role: "Diseño UX/UI, contenido y desarrollo", tech: ["Next.js", "Tailwind", "Hostinger"],
+    caseUrl: `${SITE}/aibueno/`, live: "https://aibueno.es", liveLabel: "aibueno.es" },
+  { name: "rodrigonegrete.es", tag: "Marca personal · Portfolio", cat: "Marca", year: "2026", cap: "#3b82f6", img: "portfolio",
+    title: "Mi portfolio principal, un sistema vivo",
+    desc: "El portfolio donde viven todos los casos de estudio: proyectos, laboratorio, CV y una página por caso, con SEO social y tres idiomas.",
+    role: "Diseño UX/UI y desarrollo", tech: ["Astro", "HTML · CSS · JS", "Vercel"],
+    caseUrl: `${SITE}/portfolio-2026/`, live: "https://rodrigonegrete.es", liveLabel: "rodrigonegrete.es" },
   { name: "TorreZ", tag: "Juego móvil PWA · Multijugador", cat: "Producto", year: "2026", star: true, cap: "#ff8a1f", img: "torre-z",
     title: "Apila bloques, carga tu ki y reta a tu grupo",
     desc: "Juego web para móvil (PWA) de apilar bloques con estética de anime de acción: perfectos, ki, transformaciones, duelos 1vs1 y salas con PIN de hasta 8 jugadores. Diseñado, construido y publicado por mí. Incluye estudio UX/UI mobile-first (390×844), paleta cromática del juego y análisis de cómo se juega.",
@@ -328,8 +338,6 @@ export const PROJECT_CATS = ["Todos", "IA & Auto.", "Producto", "UX / UI", "Marc
 
 // ===== Laboratorio de Capsule Corp (webs y experimentos en vivo) =====
 export const LAB = [
-  { name: "AIbueno.es", tag: "Proyecto IA boutique · Activo", desc: "Agencia de IA y desarrollo web en Barcelona: webs, apps móviles y agentes de IA.", img: "aibueno", url: "https://aibueno.es" },
-  { name: "Jukaa Tattoo", tag: "Cliente real · Tomo de manga", desc: "Tatuador de anime en Maipú. Intro con aguja, color que entra al bajar y cotizador por WhatsApp.", img: "jukaa-v2", url: "https://jukaatattoo.rodd.es" },
   { name: "Ink Madrid", tag: "Urban · Ink Network", desc: "Estilo urbano, orientado a conversión con CTA de booking prominente.", img: "inkmadrid", url: "https://inkmadrid.rodd.es" },
   { name: "Ink BCN", tag: "Minimalista · Ink Network", desc: "Estética minimalista barcelonesa. Layout limpio y alta legibilidad.", img: "inkbcn", url: "https://inkbcn.rodd.es" },
   { name: "Alto Foco Studio", tag: "Agencia · Lead gen IA", desc: "Plataforma minimalista con IA que captura leads cualificados.", img: "altofoco", url: "https://altofoco.rodd.es" },
