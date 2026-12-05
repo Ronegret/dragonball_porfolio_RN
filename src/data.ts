@@ -253,7 +253,7 @@ export const PROJECTS: Project[] = [
     ],
     role: "Diseño UX/UI, estudio de mercado, movimiento y desarrollo", tech: ["HTML · CSS · JS", "GSAP · Lenis", "Web Speech API", "Z-Image-Turbo local", "Claude Code", "Vercel"],
     caseUrl: `${SITE}/mariani/`, live: "https://mariani.rodd.es", liveLabel: "mariani.rodd.es" },
-  { name: "Jukaa Tattoo", tag: "Web real · Caso de estudio", cat: "UX / UI", year: "2026", cap: "#C21F14", img: "jukaa",
+  { name: "Jukaa Tattoo", tag: "Web real · Caso de estudio", cat: "UX / UI", year: "2026", cap: "#C21F14", img: "jukaa-v2",
     imgAlt: "Portada de Jukaa Tattoo: el titular «Anime a todo color, en tu piel» y tres tatuajes de anime en viñetas de manga",
     title: "Tatuador de anime en Santiago",
     desc: "Web nueva para Jukaa, tatuador de anime y cartoon a todo color en Maipú. La vieja hablaba en inglés, prometía blackwork y pesaba 9,4 MB en el móvil. La nueva es un tomo de manga: papel, tinta y un rojo de sello, y solo los tatuajes van a color.",
@@ -328,7 +328,7 @@ export const PROJECT_CATS = ["Todos", "IA & Auto.", "Producto", "UX / UI", "Marc
 // ===== Laboratorio de Capsule Corp (webs y experimentos en vivo) =====
 export const LAB = [
   { name: "AIbueno.es", tag: "Proyecto IA boutique · Activo", desc: "Agencia de IA y desarrollo web en Barcelona: webs, apps móviles y agentes de IA.", img: "aibueno", url: "https://aibueno.es" },
-  { name: "Jukaa Tattoo", tag: "Cliente real · Tomo de manga", desc: "Tatuador de anime en Maipú. Intro con aguja, color que entra al bajar y cotizador por WhatsApp.", img: "jukaa", url: "https://jukaatattoo.rodd.es" },
+  { name: "Jukaa Tattoo", tag: "Cliente real · Tomo de manga", desc: "Tatuador de anime en Maipú. Intro con aguja, color que entra al bajar y cotizador por WhatsApp.", img: "jukaa-v2", url: "https://jukaatattoo.rodd.es" },
   { name: "Ink Madrid", tag: "Urban · Ink Network", desc: "Estilo urbano, orientado a conversión con CTA de booking prominente.", img: "inkmadrid", url: "https://inkmadrid.rodd.es" },
   { name: "Ink BCN", tag: "Minimalista · Ink Network", desc: "Estética minimalista barcelonesa. Layout limpio y alta legibilidad.", img: "inkbcn", url: "https://inkbcn.rodd.es" },
   { name: "Alto Foco Studio", tag: "Agencia · Lead gen IA", desc: "Plataforma minimalista con IA que captura leads cualificados.", img: "altofoco", url: "https://altofoco.rodd.es" },
