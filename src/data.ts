@@ -259,7 +259,7 @@ export const PROJECTS: Project[] = [
     desc: "Web nueva para Jukaa, tatuador de anime y cartoon a todo color en Maipú. La vieja hablaba en inglés, prometía blackwork y pesaba 9,4 MB en el móvil. La nueva es un tomo de manga: papel, tinta y un rojo de sello, y solo los tatuajes van a color.",
     points: [
       ["UX", "Casi todo el mundo llega desde la bio de Instagram, con el móvil. Un cotizador de cinco preguntas abre WhatsApp con el mensaje ya escrito, y cada obra abre un visor con su ficha y un botón «Quiero uno así»."],
-      ["Marca", "Papel #F3EFE6, tinta #121212 y rojo sello #C21F14, con Archivo y Dela Gothic One. La única animación es la aguja: tres viñetas salen en gris y se llenan de color hasta un «BZZZZ!»."],
+      ["Marca", "Papel #F3EFE6, tinta #121212 y rojo sello #C21F14, con Archivo y Dela Gothic One. La aguja manda: una intro de 5 s dibuja y entinta el logo, y en la portada tres viñetas salen en gris y se llenan de color hasta un «BZZZZ!». Al bajar, cada capítulo entra con su onomatopeya."],
       ["Concurso", "Tres agentes de IA hicieron un prototipo cada uno (Viñeta, Póster y Tinta). Un cuarto agente, el jurado, los puntuó en ocho criterios. Ganó Viñeta con 61 sobre 80 y se le injertaron cuatro ideas de los otros dos."],
       ["Instagram", "Behold y una GitHub Action descargan las últimas fotos una vez al día y publican solo si hay nuevas, con una lista de fotos que no deben salir. Si algo falla, se quedan las últimas buenas."],
       ["Resultados", "De 9,4 MB a 956 KB en el móvil, 644 KB al abrir, 0 fallos en axe-core y nada fuera del ancho a 390 px. Falta conectar Instagram y probar en un iPhone real."],
@@ -328,7 +328,7 @@ export const PROJECT_CATS = ["Todos", "IA & Auto.", "Producto", "UX / UI", "Marc
 // ===== Laboratorio de Capsule Corp (webs y experimentos en vivo) =====
 export const LAB = [
   { name: "AIbueno.es", tag: "Proyecto IA boutique · Activo", desc: "Agencia de IA y desarrollo web en Barcelona: webs, apps móviles y agentes de IA.", img: "aibueno", url: "https://aibueno.es" },
-  { name: "Jukaa Tattoo", tag: "Premium · Ink Network", desc: "Identidad oscura y premium. Booking online y galería de artistas.", img: "jukaa", url: "https://jukaatattoo.rodd.es" },
+  { name: "Jukaa Tattoo", tag: "Cliente real · Tomo de manga", desc: "Tatuador de anime en Maipú. Intro con aguja, color que entra al bajar y cotizador por WhatsApp.", img: "jukaa", url: "https://jukaatattoo.rodd.es" },
   { name: "Ink Madrid", tag: "Urban · Ink Network", desc: "Estilo urbano, orientado a conversión con CTA de booking prominente.", img: "inkmadrid", url: "https://inkmadrid.rodd.es" },
   { name: "Ink BCN", tag: "Minimalista · Ink Network", desc: "Estética minimalista barcelonesa. Layout limpio y alta legibilidad.", img: "inkbcn", url: "https://inkbcn.rodd.es" },
   { name: "Alto Foco Studio", tag: "Agencia · Lead gen IA", desc: "Plataforma minimalista con IA que captura leads cualificados.", img: "altofoco", url: "https://altofoco.rodd.es" },
