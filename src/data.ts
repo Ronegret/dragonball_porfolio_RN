@@ -280,7 +280,7 @@ export const PROJECTS: Project[] = [
   { name: "Just Enjoy", tag: "TFM · Máster EBIS", cat: "IA & Auto.", year: "2026", cap: "#9b4dff", img: "just-enjoy",
     title: "Hiperautomatización para viajes",
     desc: "Plataforma del Máster EBIS que automatiza preferencias, vuelos, hotel, actividades, mapa, PDF y refinamiento con agentes IA y datos reales.",
-    role: "Arquitectura de agentes y automatización", tech: ["n8n · 27 nodos", "GPT-4.1", "Next.js", "Supabase", "SerpAPI", "Tavily"],
+    role: "Todo el proyecto: investigación, UX/UI, frontend y automatización en n8n", tech: ["n8n · 27 nodos", "GPT-4.1", "Next.js", "Supabase", "SerpAPI", "Tavily"],
     caseUrl: `${SITE}/just-enjoy/`, live: "https://www.loom.com/share/d6427541f9764c5580b900ef168f33aa", liveLabel: "Vídeo demo" },
   { name: "Iberdata", tag: "Business case · Máster EBIS", cat: "IA & Auto.", year: "2026", cap: "#ff7a1f", img: "iberdata",
     title: "Oficina de IA y Automatización (CoE)",
