@@ -265,7 +265,7 @@ export const PROJECTS: Project[] = [
       ["Resultados", "De 9,4 MB a 956 KB en el móvil, 644 KB al abrir, 0 fallos en axe-core y nada fuera del ancho a 390 px. Falta conectar Instagram y probar en un iPhone real."],
     ],
     role: "Diseño UX/UI, auditoría, dirección de arte y desarrollo", tech: ["HTML · CSS · JS", "Behold", "GitHub Actions", "Playwright", "Claude Code", "Vercel"],
-    caseUrl: `${SITE}/jukaa/`, live: "https://jukaatattoo.vercel.app", liveLabel: "jukaatattoo.vercel.app" },
+    caseUrl: `${SITE}/jukaa/`, live: "https://jukaatattoo.rodd.es", liveLabel: "jukaatattoo.rodd.es" },
   { name: "Just Enjoy", tag: "TFM · Máster EBIS", cat: "IA & Auto.", year: "2026", cap: "#9b4dff", img: "just-enjoy",
     title: "Hiperautomatización para viajes",
     desc: "Plataforma del Máster EBIS que automatiza preferencias, vuelos, hotel, actividades, mapa, PDF y refinamiento con agentes IA y datos reales.",
@@ -328,7 +328,7 @@ export const PROJECT_CATS = ["Todos", "IA & Auto.", "Producto", "UX / UI", "Marc
 // ===== Laboratorio de Capsule Corp (webs y experimentos en vivo) =====
 export const LAB = [
   { name: "AIbueno.es", tag: "Proyecto IA boutique · Activo", desc: "Agencia de IA y desarrollo web en Barcelona: webs, apps móviles y agentes de IA.", img: "aibueno", url: "https://aibueno.es" },
-  { name: "Jukaa Tattoo", tag: "Premium · Ink Network", desc: "Identidad oscura y premium. Booking online y galería de artistas.", img: "jukaa", url: "https://jukaatattoo.vercel.app" },
+  { name: "Jukaa Tattoo", tag: "Premium · Ink Network", desc: "Identidad oscura y premium. Booking online y galería de artistas.", img: "jukaa", url: "https://jukaatattoo.rodd.es" },
   { name: "Ink Madrid", tag: "Urban · Ink Network", desc: "Estilo urbano, orientado a conversión con CTA de booking prominente.", img: "inkmadrid", url: "https://inkmadrid.rodd.es" },
   { name: "Ink BCN", tag: "Minimalista · Ink Network", desc: "Estética minimalista barcelonesa. Layout limpio y alta legibilidad.", img: "inkbcn", url: "https://inkbcn.rodd.es" },
   { name: "Alto Foco Studio", tag: "Agencia · Lead gen IA", desc: "Plataforma minimalista con IA que captura leads cualificados.", img: "altofoco", url: "https://altofoco.rodd.es" },
