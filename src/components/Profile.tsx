@@ -8,7 +8,7 @@ export default function Profile() {
   return (
     <section id="perfil" className="sec">
       <div className="wrap">
-        <Splash scene="/assets/scenes/barcelona.webp" sfx="¡SCAN!" tag="Scouter · Lectura de combate" title="Diseño de producto con *IA aplicada.*" pos="62% 40%" className="narrow">
+        <Splash scene="/assets/scenes/barcelona-v2.webp" sfx="¡SCAN!" tag="Scouter · Lectura de combate" title="Diseño de producto con *IA aplicada.*" pos="62% 40%" className="narrow">
           <p>Base de operaciones: Barcelona, a la sombra de la Sagrada Familia. Desde aquí entreno cada día producto, UX y automatización con IA.</p>
         </Splash>
 
@@ -16,7 +16,7 @@ export default function Profile() {
           <Reveal>
             <div style={{ position: "relative", display: "grid", placeItems: "center" }}>
               <div className="hero-ring r1" style={{ width: "min(80%,340px)" }} />
-              <img className="perfil-ava" src="/assets/rod/portrait.webp" alt="Rodrigo Negrete con su camiseta de Capsule Corp" loading="lazy" decoding="async"
+              <img className="perfil-ava" src="/assets/rod/portrait-v2.webp" alt="Rodrigo Negrete con su camiseta de Capsule Corp" loading="lazy" decoding="async"
                 style={{ width: "min(88%,360px)", filter: "drop-shadow(0 26px 46px rgba(0,0,0,.6))", position: "relative", zIndex: 2 }} />
             </div>
           </Reveal>

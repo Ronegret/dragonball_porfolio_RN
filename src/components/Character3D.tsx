@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { sfx, introPending, whenIntroDone } from "../lib";
+import { ligero, sfx, introPending, whenIntroDone } from "../lib";
 
 // Orden de evolución (nº de imagen): base, saiyan, fase 3, blue, ultra instinto, fase 4
 const ORDER = [1, 2, 5, 3, 4, 6];
@@ -140,8 +140,9 @@ export default function Character3D() {
     const loop = (now = 0) => {
       if (!onScreen || document.hidden || paused) { raf = 0; return; }
       raf = requestAnimationFrame(loop);
-      if (now - last < 15) return;   // tope de 60 fps: en pantallas de 120/144 Hz el aura iba al doble de velocidad y coste
-      last = now; t += reduce ? 0 : 0.016;
+      const low = ligero();
+      if (now - last < (low ? 30 : 15)) return;   // tope de 60 fps: en pantallas de 120/144 Hz el aura iba al doble de velocidad y coste
+      last = now; t += reduce ? 0 : low ? 0.032 : 0.016;
       const f = formRef.current, S0 = SIZE[f];
       if (burstRef.current > 0) {
         boost = Math.max(boost, 2.6); for (let k = 0; k < 4; k++) bolt();
@@ -175,15 +176,15 @@ export default function Character3D() {
       if (S0 < 0.5) {
         // forma base: solo un brillo suave que rodea la silueta
         flames(contour(pr, S, 1), 0.012, -ph * 0.5);
-        ctx.save(); ctx.fillStyle = glow(body.h * 0.6, 0.06, 0.22); ctx.shadowColor = rgba(0.9); ctx.shadowBlur = 24; ctx.fill(); ctx.restore();
+        ctx.save(); ctx.fillStyle = glow(body.h * 0.6, 0.06, 0.22); ctx.shadowColor = rgba(0.9); ctx.shadowBlur = low ? 0 : 24; ctx.fill(); ctx.restore();
       } else {
         // 1) llamarada exterior, grande y difusa
         flames(contour(pr, S, 1.35), 0.1 * S, -ph * 0.8 + 2.3);
-        ctx.save(); ctx.fillStyle = glow(body.h * 0.85, 0.12, 0.3); ctx.shadowColor = rgba(1); ctx.shadowBlur = 30; ctx.fill(); ctx.restore();
+        ctx.save(); ctx.fillStyle = glow(body.h * 0.85, 0.12, 0.3); ctx.shadowColor = rgba(1); ctx.shadowBlur = low ? 0 : 30; ctx.fill(); ctx.restore();
         // 2) aura principal con lenguas de fuego
         const main = contour(pr, S, 1);
         flames(main, 0.085 * S, -ph);
-        ctx.save(); ctx.fillStyle = glow(body.h * 0.7, 0.55, 0.5); ctx.shadowColor = rgba(1); ctx.shadowBlur = 16; ctx.fill(); ctx.restore();
+        ctx.save(); ctx.fillStyle = glow(body.h * 0.7, 0.55, 0.5); ctx.shadowColor = rgba(1); ctx.shadowBlur = low ? 0 : 16; ctx.fill(); ctx.restore();
         // 3) trazos verticales que suben dentro del aura
         const nStreak = STREAKS[f];
         ctx.save(); flames(main, 0.085 * S, -ph); ctx.clip(); ctx.lineCap = "round";

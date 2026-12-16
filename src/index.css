@@ -1437,3 +1437,7 @@ button,[role="button"],summary{-webkit-user-select:none;user-select:none;-webkit
 h1,h2,h3,.sec-head p{text-wrap:balance}                                    /* líneas equilibradas en titulares */
 p,li{text-wrap:pretty}                                                      /* sin palabras sueltas al final de un párrafo */
 @media (max-width:620px){.tl-item h3{font-size:17px}.edu h3{font-size:15.5px}}   /* títulos largos de cargo y estudios: tres líneas en vez de cuatro */
+
+/* ===== modo ligero (public/ligero.js): equipos que van a tirones. Fuera las animaciones de adorno sin fin ===== */
+html.ligero :is(.nebula,.obj-float,.hero-ring,.sk-img,.ki-img,.orb,.orb-ring i,.orb-swirl,.dball,.tc-rays){animation:none!important}
+html.ligero .pod-fly{display:none}

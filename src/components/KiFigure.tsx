@@ -1,5 +1,6 @@
 import { useEffect, useRef } from "react";
 import { useReducedMotion } from "framer-motion";
+import { ligero } from "../lib";
 
 /** Personaje cargando ki: la imagen (con su aura pintada) más una capa de canvas con rayos, humo, niebla de energía,
  *  chispas y ondas en el suelo. El ratón (o el dedo) acerca el aura: los rayos saltan hacia el cursor, el personaje
@@ -69,7 +70,7 @@ export default function KiFigure({ src, alt }: { src: string; alt: string }) {
 
     const frame = (now: number) => {
       raf = requestAnimationFrame(frame);
-      if (now - last < 15) return;
+      if (now - last < (ligero() ? 30 : 15)) return;
       const dt = Math.min(2.5, (now - last) / 16.67 || 1); last = now; t += dt / 60;
       const r = canvas.getBoundingClientRect();
       px = ptr.x - r.left; py = ptr.y - r.top;

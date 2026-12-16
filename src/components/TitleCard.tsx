@@ -32,8 +32,6 @@ export default function TitleCard({ launch, onStart, onSilent }: { launch: boole
   const reduce = useReducedMotion();
   const ctxRef = useRef<gsap.Context | null>(null);
 
-  useEffect(() => { preloadSfx("intro"); }, []);   // la música se descarga mientras suena la animación
-
   useLayoutEffect(() => {
     if (reduce) return;
     let cancelled = false;
@@ -116,7 +114,7 @@ export default function TitleCard({ launch, onStart, onSilent }: { launch: boole
         </h1>
         <p className="tc-sub"><span>AI Product Designer</span><span className="sep"> · </span><span>UX/UI · Automatización con IA</span></p>
         <div className="tc-actions">
-          <button className="btn gold tc-start" onClick={onStart} autoFocus>▶ Comenzar la aventura</button>
+          <button className="btn gold tc-start" onPointerEnter={() => preloadSfx("intro")} /* 475 KB: solo si va a usarse */ onClick={onStart} autoFocus>▶ Comenzar la aventura</button>
           <button className="loader-skip" onClick={onSilent}>Entrar sin sonido</button>
         </div>
       </div>

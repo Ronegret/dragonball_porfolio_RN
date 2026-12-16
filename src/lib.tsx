@@ -290,6 +290,8 @@ export function CountUp({ value, delay = 0 }: { value: string; delay?: number })
 }
 
 /** En escritorio los desplegables arrancan abiertos; en tablet/móvil, plegados */
+/** modo ligero automático (public/ligero.js): el equipo va a tirones */
+export const ligero = () => document.documentElement.classList.contains("ligero");
 export const isWide = () => window.matchMedia("(min-width:901px)").matches;
 
 export function More({ open, onToggle, more, label }: { open: boolean; onToggle: () => void; more: number; label: string }) {

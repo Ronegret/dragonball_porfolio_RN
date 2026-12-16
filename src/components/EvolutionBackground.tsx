@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { TRANSFORMATIONS } from "../data";
+import { ligero } from "../lib";
 
 gsap.registerPlugin(ScrollTrigger);
 const FRAMES = 192;
@@ -17,14 +18,16 @@ export default function EvolutionBackground() {
     const frames: HTMLImageElement[] = [];
     let cw = 0, ch = 0, dpr = 1, cur = -1;
 
-    // los 6 MB de fotogramas se piden solo cuando "Poderes" está cerca, para no competir con el hero
+    // los 3 MB de fotogramas se piden solo cuando "Poderes" está cerca, para no competir con el hero
     const io = new IntersectionObserver(([e]) => {
       if (!e.isIntersecting) return;
       io.disconnect();
+      const paso = ligero() ? 3 : 1;                                    // modo ligero: uno de cada tres
       for (let i = 1; i <= FRAMES; i++) {
+        if ((i - 1) % paso) { frames.push(frames[i - 2]); continue; }
         const im = new Image();
-        im.src = `/assets/frames/f${String(i).padStart(4, "0")}.jpg`;
-        im.onload = () => { if ((cur < 0 ? 0 : cur) === i - 1) draw(i - 1, true); };   // pinta el fotograma pedido en cuanto llega
+        im.src = `/assets/evo/f${String(i).padStart(4, "0")}.webp`;
+        im.onload = () => { const c = cur < 0 ? 0 : cur; if (frames[c] === im) draw(c, true); };   // pinta el fotograma pedido en cuanto llega
         frames.push(im);
       }
     }, { rootMargin: "1500px 0px" });

@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
 import { TRANSFORMATIONS } from "../data";
-import { introPending, whenIntroDone } from "../lib";
+import { introPending, ligero, whenIntroDone } from "../lib";
 
 /** Universo de fondo: nebulosa + campo de partículas interactivo (canvas) + planetas con parallax anclados
  *  a su sección + la cápsula de Goku cruzando el cielo.
@@ -44,7 +44,7 @@ export default function SpaceBackground() {
 
     const build = () => {
       const mobile = W < 760;
-      const n = Math.round(Math.min(mobile ? 90 : 190, Math.max(60, (W * H) / 9000)));
+      const n = Math.round(Math.min(mobile ? 90 : 190, Math.max(60, (W * H) / 9000))) >> (ligero() ? 1 : 0);
       stars = Array.from({ length: n }, (_, i) => {
         const z = Math.pow(Math.random(), 1.6) * 0.85 + 0.15;             // pocas cercanas, muchas lejanas
         const dust = i < (mobile ? 5 : 9);                                // motas grandes y difusas de nebulosa
@@ -60,7 +60,7 @@ export default function SpaceBackground() {
     const size = () => {
       const w = window.innerWidth, h = window.innerHeight;
       const rebuild = Math.abs(w - W) > 80 || Math.abs(h - H) > 160 || !stars.length;
-      dpr = Math.min(window.devicePixelRatio || 1, 1.5); W = w; H = h;
+      dpr = Math.min(window.devicePixelRatio || 1, ligero() ? 1 : 1.5); W = w; H = h;
       canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       if (rebuild) build();
@@ -170,7 +170,7 @@ export default function SpaceBackground() {
 
     const loop = (now: number) => {
       raf = requestAnimationFrame(loop);
-      if (now - last < 15) return;                                      // tope de 60 fps en pantallas rápidas
+      if (now - last < (ligero() ? 30 : 15)) return;                    // tope de 60 fps en pantallas rápidas (30 en modo ligero)
       frame(now);
     };
     let paused = introPending();                                        // la intro tapa la pantalla: el bucle espera a que termine
@@ -179,13 +179,15 @@ export default function SpaceBackground() {
 
     size(); measure();
     window.addEventListener("resize", size);
+    const onLigero = () => { stars = []; size(); };
+    window.addEventListener("rn-ligero", onLigero);
     document.addEventListener("visibilitychange", onVis);
     if (reduce) placeObjects(window.scrollY); else if (!paused) raf = requestAnimationFrame(loop);
     const m1 = setTimeout(measure, 800), m2 = setTimeout(measure, 2800);   // tras cargar fuentes e imágenes cambian las alturas
 
     return () => {
       cancelAnimationFrame(raf); clearTimeout(m1); clearTimeout(m2); ro.disconnect(); stopWait();
-      window.removeEventListener("resize", size); window.removeEventListener("evo-phase", onPhase);
+      window.removeEventListener("resize", size); window.removeEventListener("rn-ligero", onLigero); window.removeEventListener("evo-phase", onPhase);
       window.removeEventListener("pointermove", onMove); window.removeEventListener("pointerdown", onDown);
       document.removeEventListener("pointerleave", onLeave); document.removeEventListener("visibilitychange", onVis);
     };
@@ -197,10 +199,10 @@ export default function SpaceBackground() {
       <canvas className="starfield" ref={cv} />
       {OBJECTS.map((o) => (
         <div key={o.cls} className={"sp-obj " + o.cls + " side-" + o.side} data-anchor={o.anchor}>
-          <img className="obj-float" src={`/assets/space/${o.img}.webp`} alt="" decoding="async" loading="lazy" />
+          <img className="obj-float" src={`/assets/space/${o.img}-v2.webp`} alt="" decoding="async" loading="lazy" />
         </div>
       ))}
-      <div className="pod-fly"><img src="/assets/space/pod.webp" alt="" decoding="async" loading="lazy" /></div>
+      <div className="pod-fly"><img src="/assets/space/pod-v2.webp" alt="" decoding="async" loading="lazy" /></div>
     </div>
   );
 }
